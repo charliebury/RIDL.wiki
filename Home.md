@@ -6,7 +6,7 @@
 - [How to run in brief](https://github.com/charliebury/RIDL/wiki/How-to-run-in-brief)
 - [Dependencies](https://github.com/charliebury/RIDL/wiki/Dependencies)
 - [Writing the RIDL input file](#writing-the-ridl-input-file)
-- [Running RIDL from command line](#running-ridl-from-command-line)
+- [Running RIDL from command line](https://github.com/charliebury/RIDL/wiki/Running-RIDL-from-command-line)
 - [Inspecting the output](https://github.com/charliebury/RIDL/wiki/Inspecting-the-output)
 - [Issues and errors](https://github.com/charliebury/RIDL/wiki/Issues-and-errors)
 - [Citing when using the scripts](https://github.com/charliebury/RIDL/wiki/Citing-when-using-the-scripts)
