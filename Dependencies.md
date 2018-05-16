@@ -1,3 +1,5 @@
+[Return home](https://github.com/charliebury/RIDL/wiki)
+
 The scripts require the following to run:
 
 - *Python 2.7* (main testing performed on 2.7.10)
