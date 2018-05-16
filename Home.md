@@ -2,7 +2,7 @@
 *RIDL* (**R**adiation-**I**nduced **D**ensity **L**oss) is a program to calculate per-atom metrics to describe electron density change between complete diffraction datasets collected at successive doses. It has been primarily developed as a high-throughput tool for site-specific radiation damage analysis, however is also applicable for tracking time-dependent changes in time-resolved crystallographic data.
 
 ## Wiki Contents
-- [A brief background](#a-brief-background)
+- [A brief background](https://github.com/charliebury/RIDL/wiki/A-brief-background)
 - [Dependencies](#dependencies)
 - [Writing the RIDL input file](#writing-the-ridl-input-file)
 - [Running RIDL from command line](#running-ridl-from-command-line)
