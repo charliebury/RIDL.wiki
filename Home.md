@@ -1,6 +1,16 @@
 ## What is RIDL?
 *RIDL* (**R**adiation-**I**nduced **D**ensity **L**oss) is a program to calculate per-atom metrics to describe electron density change between complete diffraction datasets collected at successive doses. It has been primarily developed as a high-throughput tool for site-specific radiation damage analysis, however is also applicable for tracking time-dependent changes in time-resolved crystallographic data.
 
+## Wiki Contents
+- [A brief background](#a-brief-background)
+- [Dependencies](#dependencies)
+- [Writing the RIDL input file](#writing-the-ridl-input-file)
+- [Running RIDL from command line](#running-ridl-from-command-line)
+- [Inspecting the output](#inspecting-the-output)
+- [Issues and errors](#issues-and-errors)
+- [Citing when using the scripts](#citing-when-using-the-scripts)
+
+
 ## Queries and feedback
 
 - Please email csbury@me.com
@@ -18,12 +28,3 @@
 - Run on command line using ```python runRIDL.py -i input.txt -pco```
 
 - If RIDL does not run to completion, please see the section "*RIDL did not finish, help!*" below for help. 
-
-## Contents
-- [A brief background](#a-brief-background)
-- [Dependencies](#dependencies)
-- [Writing the RIDL input file](#writing-the-ridl-input-file)
-- [Running RIDL from command line](#running-ridl-from-command-line)
-- [Inspecting the output](#inspecting-the-output)
-- [Issues and errors](#issues-and-errors)
-- [Citing when using the scripts](#citing-when-using-the-scripts)
