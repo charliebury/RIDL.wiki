@@ -1,5 +1,3 @@
-# Quick hints
-
 - Running for the first time? Use ```python runRIDL.py --dependencies``` to check all required dependencies are present.
 
 - The RIDL pipeline has been broken down into 3 components:
