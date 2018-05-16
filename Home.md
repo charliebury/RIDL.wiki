@@ -18,13 +18,3 @@
 - Let me know your thoughts so that I can improve the program: https://goo.gl/forms/9aRrEwT1TUUqLroB2 (this is an anonymous form)
 
 - If you see a bug and it is not reported in the "Issues and errors" section below, please let me know!
-
-## How to run in brief
-
-- Compose a plain text input file for the job. See: "*Writing the RIDL input file*" section below
-
-- Check that input data are in a suitable format. See "*What data are needed to run RIDL?*" section below
-
-- Run on command line using ```python runRIDL.py -i input.txt -pco```
-
-- If RIDL does not run to completion, please see the section "*RIDL did not finish, help!*" below for help. 
