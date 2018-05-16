@@ -18,3 +18,12 @@
 - Run on command line using ```python runRIDL.py -i input.txt -pco```
 
 - If RIDL does not run to completion, please see the section "*RIDL did not finish, help!*" below for help. 
+
+## Contents
+- [A brief background](#a-brief-background)
+- [Dependencies](#dependencies)
+- [Writing the RIDL input file](#writing-the-ridl-input-file)
+- [Running RIDL from command line](#running-ridl-from-command-line)
+- [Inspecting the output](#inspecting-the-output)
+- [Issues and errors](#issues-and-errors)
+- [Citing when using the scripts](#citing-when-using-the-scripts)
