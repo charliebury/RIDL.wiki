@@ -3,7 +3,7 @@
 
 ## Wiki Contents
 - [A brief background](https://github.com/charliebury/RIDL/wiki/A-brief-background)
-- [Dependencies](#dependencies)
+- [Dependencies](https://github.com/charliebury/RIDL/wiki/Dependencies)
 - [Writing the RIDL input file](#writing-the-ridl-input-file)
 - [Running RIDL from command line](#running-ridl-from-command-line)
 - [Inspecting the output](#inspecting-the-output)
