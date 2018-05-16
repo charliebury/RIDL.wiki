@@ -1,1 +1,1 @@
-email: csbury@me.com
+For any queries, email the author at csbury@me.com
