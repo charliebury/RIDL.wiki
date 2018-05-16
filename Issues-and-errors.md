@@ -1,3 +1,5 @@
+[Return home](https://github.com/charliebury/RIDL/wiki)
+
 - Please check that you are running `Python` version **2.7** or higher, but **not** version **3.x**. If run with version 3.x, the script will break with the error:
 ```
 File "runRIDL.py", line 110
