@@ -1,3 +1,5 @@
+[Return home](https://github.com/charliebury/RIDL/wiki)
+
 For the general case, the a plain-text input file must be written manually.
 
 #### Tips:
