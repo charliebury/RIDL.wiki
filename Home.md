@@ -8,7 +8,7 @@
 - [Writing the RIDL input file](#writing-the-ridl-input-file)
 - [Running RIDL from command line](#running-ridl-from-command-line)
 - [Inspecting the output](https://github.com/charliebury/RIDL/wiki/Inspecting-the-output)
-- [Issues and errors](#issues-and-errors)
+- [Issues and errors](https://github.com/charliebury/RIDL/wiki/Issues-and-errors)
 - [Citing when using the scripts](https://github.com/charliebury/RIDL/wiki/Citing-when-using-the-scripts)
 
 
