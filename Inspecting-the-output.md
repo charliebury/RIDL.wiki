@@ -1,3 +1,5 @@
+[Return home](https://github.com/charliebury/RIDL/wiki)
+
 RIDL has two output modes. To generate simply CSV-format files of the damage metrics per atom, run:
 
 ```python runRIDL.py -pc```
