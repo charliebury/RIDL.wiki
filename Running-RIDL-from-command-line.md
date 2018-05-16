@@ -1,3 +1,5 @@
+[Return home](https://github.com/charliebury/RIDL/wiki)
+
 The simplest way to run the RIDL pipeline is to run it directly from the command line. For a default run of RIDL (including generation of HTML-format summary file with accompanying SVG-format graphs), run:
 
 ```python runRIDL.py -i inputFile.txt -p -c -o```
